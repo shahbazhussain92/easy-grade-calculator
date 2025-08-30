@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy Multi Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <img src="logo.jpg" alt="Logo" class="logo">
+  </header>
+
+  <main class="container">
+    <!-- Grade Calculator -->
+    <div class="calculator-box grade-box">
+      <h2>Grade Calculator</h2>
+      <p>Calculate your grade based on total questions and wrong answers.</p>
+      <form id="gradeForm">
+        <input type="number" id="totalQuestions" placeholder="Total Questions" required>
+        <input type="number" id="wrongAnswers" placeholder="Wrong Answers" required>
+        <button type="submit" class="calc-button">Calculate</button>
+      </form>
+      <p id="gradeResult">Grade: F</p>
+    </div>
+
+   <!-- Tip Calculator -->
+<div class="calculator-box tip-box">
+  <h2>Tip Calculator</h2>
+  <p>Calculate tip based on bill and tip percentage.</p>
+  <form id="tipForm">
+    <input type="number" id="billAmount" placeholder="Bill Amount" required>
+    <input type="number" id="tipPercentage" placeholder="Tip %" required>
+    <input type="number" id="numPeople" placeholder="Number of People" value="1" min="1" required>
+    <button type="submit" class="calc-button">Calculate</button>
+  </form>
+  <p id="tipResult">Tip: $0</p>
+</div>
+
+
+    <!-- Percentage Calculator -->
+    <div class="calculator-box percent-box">
+      <h2>Percentage Calculator</h2>
+      <p>Find the percentage from total and part values.</p>
+      <form id="percentageForm">
+        <input type="number" id="totalValue" placeholder="Total Value" required>
+        <input type="number" id="valueToCalculate" placeholder="Value" required>
+        <button type="submit" class="calc-button">Calculate</button>
+      </form>
+      <p id="percentageResult">Percentage: 0%</p>
+    </div>
+
+    <!-- Loan Calculator -->
+    <div class="calculator-box loan-box">
+      <h2>Loan Calculator</h2>
+      <p>Calculate monthly payment for loan amount, interest, and term.</p>
+      <form id="loanForm">
+        <input type="number" id="loanAmount" placeholder="Loan Amount" required>
+        <input type="number" id="interestRate" placeholder="Interest Rate (%)" required>
+        <input type="number" id="loanTerm" placeholder="Loan Term (Months)" required>
+        <button type="submit" class="calc-button">Calculate</button>
+      </form>
+      <p id="loanResult">Monthly Payment: $0</p>
+    </div>
+
+    <!-- Password Generator -->
+    <div class="calculator-box password-box">
+      <h2>Password Generator</h2>
+      <p>Generate a strong, random password.</p>
+      <button id="generatePassword" class="calc-button">Generate Password</button>
+      <p id="passwordResult">Your Password: </p>
+    </div>
+  </main>
+<!-- Articles Section -->
+<div class="articles-section">
+  <h2>Helpful Articles</h2>
+  <div class="article-box" onclick="openArticle(0)">
+    <h3>How to Calculate Your Grade Easily</h3>
+    <p>Learn the easiest way to calculate your grades using our Grade Calculator...</p>
+  </div>
+  <div class="article-box" onclick="openArticle(1)">
+    <h3>Tips for Tipping Correctly</h3>
+    <p>Learn how to calculate the correct tip for restaurants and services...</p>
+  </div>
+  <div class="article-box" onclick="openArticle(2)">
+    <h3>Percentage Calculation Made Simple</h3>
+    <p>Step-by-step guide to calculating percentages quickly...</p>
+  </div>
+</div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

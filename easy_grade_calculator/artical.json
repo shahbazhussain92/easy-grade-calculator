@@ -1,0 +1,27 @@
+[
+  {
+    "title": "How to Calculate Your Grade Easily",
+    "content": "Using our Grade Calculator, you can easily calculate your grades by inputting total questions and wrong answers. Follow these simple steps to get your accurate grade in seconds. Remember to double-check your inputs for correctness.",
+    "image": "images/grade-tips.jpg"
+  },
+  {
+    "title": "Tips for Tipping Correctly",
+    "content": "Calculating tips is simple with our Tip Calculator. Enter the bill amount, tip percentage, and number of people sharing the bill. Learn the correct way to tip in restaurants or services without overpaying.",
+    "image": "images/tip-tips.jpg"
+  },
+  {
+    "title": "Percentage Calculation Made Simple",
+    "content": "To calculate the percentage of a number, divide the part by the total and multiply by 100. Our Percentage Calculator automates this for you, making math easy and accurate.",
+    "image": "images/percentage.jpg"
+  },
+  {
+    "title": "Loan Payments Made Easy",
+    "content": "Using our Loan Calculator, you can quickly find out your monthly payment for any loan amount, interest rate, and term. Plan your finances better and avoid surprises in repayments.",
+    "image": "images/loan.jpg"
+  },
+  {
+    "title": "Generate Strong Passwords",
+    "content": "Keep your accounts secure by generating strong, random passwords using our Password Generator. Learn best practices for creating safe passwords and managing them efficiently.",
+    "image": "images/password.jpg"
+  }
+]

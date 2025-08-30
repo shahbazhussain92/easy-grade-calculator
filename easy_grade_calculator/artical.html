@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <img src="logo.jpg" alt="Logo" class="logo" onclick="goHome()" style="cursor:pointer;">
+  </header>
+
+  <main class="container">
+    <div class="article-content">
+      <h2 id="articleTitle"></h2>
+      <p id="articleText"></p>
+    </div>
+  </main>
+
+  <script>
+    // Go back to main page
+    function goHome() {
+      window.location.href = "index.html";
+    }
+
+    // Load article from localStorage
+    const article = JSON.parse(localStorage.getItem('currentArticle'));
+    if(article){
+      document.getElementById('articleTitle').textContent = article.title;
+      document.getElementById('articleText').textContent = article.content;
+    }
+  </script>
+</body>
+</html>

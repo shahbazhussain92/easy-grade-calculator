@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica', sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  line-height: 1.5;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Calculator boxes */
+.calculator-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.calculator-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.calculator-box h2 {
+  color: #004d40;
+  margin-bottom: 10px;
+}
+
+.calculator-box p {
+  margin-bottom: 15px;
+  color: #00695c;
+}
+
+input[type="number"] {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #004d40;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.calc-button {
+  padding: 10px 15px;
+  border: 2px solid #004d40;
+  border-radius: 6px;
+  background: transparent;
+  color: #004d40;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.calc-button:hover {
+  background-color: #004d40;
+  color: #ffffff;
+}
+
+/* Different background colors for boxes */
+.grade-box { background-color: #e0f7fa; }
+.tip-box { background-color: #fff3e0; }
+.percent-box { background-color: #e8f5e9; }
+.loan-box { background-color: #f3e5f5; }
+.password-box { background-color: #fffde7; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.articles-section {
+  margin-top: 50px;
+  padding: 20px;
+}
+
+.articles-section h2 {
+  color: #004d40;
+  margin-bottom: 20px;
+}
+
+.article-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.article-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.article-box h3 {
+  color: #004d40;
+  margin-bottom: 10px;
+}
+
+.article-box p {
+  color: #333;
+}
+
+
+.article-content {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.article-content h2 {
+  color: #004d40;
+  margin-bottom: 15px;
+}
+
+.article-content p {
+  color: #333;
+  line-height: 1.7;
+  font-size: 16px;
+}
